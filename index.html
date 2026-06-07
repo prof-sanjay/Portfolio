@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sanjay Muraleedharan - Software Engineer, ML Enthusiast, Full Stack Developer">
+    <title>Sanjay Muraleedharan | Software Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">SM</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-container">
+            <div class="hero-image-wrap">
+                <img src="Sanjay%20pic.PNG" alt="Sanjay Muraleedharan" class="hero-photo">
+            </div>
+            <div class="hero-content">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Sanjay Muraleedharan</h1>
+                <h2 class="hero-role">Software Engineer &amp; ML Enthusiast</h2>
+                <p class="hero-intro">
+                    Aspiring software engineer with a solid foundation in machine learning, web development,
+                    and AI-powered applications. Passionate about building intelligent, data-driven solutions
+                    that make a real-world impact.
+                </p>
+                <div class="hero-actions">
+                    <!-- Update href with your actual resume file name if different -->
+                    <a href="Sanjay%20Resume%20(2).pdf" download class="btn btn-primary">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fas fa-paper-plane"></i> Contact Me
+                    </a>
+                </div>
+                <div class="hero-social">
+                    <a href="mailto:sanjayinmarch11@gmail.com" title="Email" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <!-- TODO: Replace # with your actual LinkedIn profile URL -->
+                    <a href="#" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <!-- TODO: Replace # with your actual GitHub profile URL -->
+                    <a href="#" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="hero-scroll-hint" aria-label="Scroll down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get to Know Me</span>
+                <h2>About Me</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text fade-in">
+                    <p>
+                        I am an aspiring software engineer currently pursuing my <strong>M.Tech in Computer Science
+                        and Engineering</strong> at Amrita Vishwa Vidyapeetham. With a strong foundation in machine
+                        learning, full-stack web development, and multiple programming languages, I strive to build
+                        innovative solutions that bridge the gap between data and real-world applications.
+                    </p>
+                    <p>
+                        My work spans AI-powered assistants, crop intelligence systems, journal platforms, and
+                        expense management tools. I thrive in collaborative environments and am constantly seeking
+                        to grow in the ever-evolving technology landscape.
+                    </p>
+                    <div class="trait-list">
+                        <span class="trait"><i class="fas fa-bolt"></i> Quick Learner</span>
+                        <span class="trait"><i class="fas fa-clock"></i> Punctual</span>
+                        <span class="trait"><i class="fas fa-fire-flame-curved"></i> Hardworking</span>
+                    </div>
+                </div>
+                <div class="about-interests fade-in">
+                    <h3>Areas of Interest</h3>
+                    <div class="interest-cards">
+                        <div class="interest-card">
+                            <span class="interest-icon"><i class="fas fa-chart-bar"></i></span>
+                            <span>Data Science &amp; Analytics</span>
+                        </div>
+                        <div class="interest-card">
+                            <span class="interest-icon"><i class="fas fa-brain"></i></span>
+                            <span>Artificial Intelligence / ML</span>
+                        </div>
+                        <div class="interest-card">
+                            <span class="interest-icon"><i class="fas fa-layer-group"></i></span>
+                            <span>Full Stack Development</span>
+                        </div>
+                        <div class="interest-card">
+                            <span class="interest-icon"><i class="fas fa-guitar"></i></span>
+                            <span>Music &amp; Guitar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATION SECTION ===== -->
+    <section class="section education-section" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Academic Background</span>
+                <h2>Education</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="timeline">
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-body">
+                        <span class="edu-year">2025 – 2027</span>
+                        <h3>M.Tech in Computer Science and Engineering</h3>
+                        <p class="edu-institution">
+                            <i class="fas fa-university"></i> Amrita Vishwa Vidyapeetham
+                        </p>
+                        <p class="edu-grade">
+                            <i class="fas fa-award"></i> CGPA: 7.75
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-body">
+                        <span class="edu-year">2021 – 2025</span>
+                        <h3>B.Tech in Computer Science and Engineering</h3>
+                        <p class="edu-institution">
+                            <i class="fas fa-university"></i> Nehru College of Engineering and Research Centre
+                        </p>
+                        <p class="edu-grade">
+                            <i class="fas fa-award"></i> CGPA: 7.48
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-body">
+                        <span class="edu-year">2019 – 2021</span>
+                        <h3>Class XII — Higher Secondary</h3>
+                        <p class="edu-institution">
+                            <i class="fas fa-school"></i> Amrita Vidyalayam, Ottapalam
+                        </p>
+                        <p class="edu-grade">
+                            <i class="fas fa-award"></i> Percentage: 85%
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-body">
+                        <span class="edu-year">2018 – 2019</span>
+                        <h3>Class X — Secondary School</h3>
+                        <p class="edu-institution">
+                            <i class="fas fa-school"></i> Indian School, Salalah
+                        </p>
+                        <p class="edu-grade">
+                            <i class="fas fa-award"></i> Percentage: 80.6%
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Technical Expertise</span>
+                <h2>Skills</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="skills-grid">
+
+                <div class="skill-card fade-in">
+                    <div class="skill-card-header">
+                        <span class="skill-icon"><i class="fas fa-code"></i></span>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="badge-group">
+                        <span class="badge">Python</span>
+                        <span class="badge">C</span>
+                        <span class="badge">Java</span>
+                        <span class="badge">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-card fade-in">
+                    <div class="skill-card-header">
+                        <span class="skill-icon"><i class="fas fa-laptop-code"></i></span>
+                        <h3>Web Development</h3>
+                    </div>
+                    <div class="badge-group">
+                        <span class="badge">HTML</span>
+                        <span class="badge">CSS</span>
+                        <span class="badge">React</span>
+                        <span class="badge">Node.js</span>
+                        <span class="badge">Express.js</span>
+                        <span class="badge">Flask</span>
+                        <span class="badge">FastAPI</span>
+                    </div>
+                </div>
+
+                <div class="skill-card fade-in">
+                    <div class="skill-card-header">
+                        <span class="skill-icon"><i class="fas fa-brain"></i></span>
+                        <h3>AI &amp; Machine Learning</h3>
+                    </div>
+                    <div class="badge-group">
+                        <span class="badge">Machine Learning</span>
+                        <span class="badge">TensorFlow</span>
+                        <span class="badge">CNN</span>
+                        <span class="badge">Random Forest</span>
+                        <span class="badge">RAG</span>
+                        <span class="badge">LangGraph</span>
+                        <span class="badge">LLM Integration</span>
+                    </div>
+                </div>
+
+                <div class="skill-card fade-in">
+                    <div class="skill-card-header">
+                        <span class="skill-icon"><i class="fas fa-database"></i></span>
+                        <h3>Databases</h3>
+                    </div>
+                    <div class="badge-group">
+                        <span class="badge">MySQL</span>
+                        <span class="badge">MongoDB</span>
+                        <span class="badge">PostgreSQL</span>
+                        <span class="badge">pgvector</span>
+                        <span class="badge">DBMS</span>
+                    </div>
+                </div>
+
+                <div class="skill-card fade-in">
+                    <div class="skill-card-header">
+                        <span class="skill-icon"><i class="fas fa-tools"></i></span>
+                        <h3>Tools &amp; Technologies</h3>
+                    </div>
+                    <div class="badge-group">
+                        <span class="badge">Git</span>
+                        <span class="badge">Docker</span>
+                        <span class="badge">Playwright</span>
+                        <span class="badge">REST API</span>
+                        <span class="badge">MERN Stack</span>
+                        <span class="badge">OpenRouter</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What I've Built</span>
+                <h2>Projects</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="projects-grid">
+
+                <!-- Project 1: AI Real Estate Assistant -->
+                <div class="project-card fade-in">
+                    <div class="project-top">
+                        <div class="project-icon-wrap">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="project-title-area">
+                            <h3>AI-Powered Real Estate Assistant</h3>
+                            <span class="project-label">Telegram Bot + RAG System</span>
+                        </div>
+                    </div>
+                    <p class="project-desc">
+                        A Telegram-based AI assistant for real estate queries, enabling conversational
+                        property search, comparison, and market analysis without a traditional UI.
+                        Powered by a full Retrieval-Augmented Generation pipeline for intelligent responses.
+                    </p>
+                    <ul class="project-features">
+                        <li>Conversational property search &amp; market analysis via Telegram</li>
+                        <li>RAG pipeline with PostgreSQL vector search (pgvector) &amp; LangGraph</li>
+                        <li>End-to-end data pipeline: web scraping, normalization, vector embeddings</li>
+                        <li>LLM integration via OpenRouter; containerized with Docker</li>
+                    </ul>
+                    <div class="project-stack">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>PostgreSQL</span>
+                        <span>LangGraph</span>
+                        <span>Docker</span>
+                        <span>OpenRouter</span>
+                        <span>Playwright</span>
+                    </div>
+                </div>
+
+                <!-- Project 2: REFLECT -->
+                <div class="project-card fade-in">
+                    <div class="project-top">
+                        <div class="project-icon-wrap">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <div class="project-title-area">
+                            <h3>REFLECT</h3>
+                            <span class="project-label">Diary &amp; Journal Web Application</span>
+                        </div>
+                    </div>
+                    <p class="project-desc">
+                        A full-featured MERN-stack daily journal web application with a React frontend
+                        and REST APIs for managing personal reflections and diary entries with ease.
+                    </p>
+                    <ul class="project-features">
+                        <li>Full CRUD functionality for journal entries</li>
+                        <li>React-based responsive and intuitive frontend</li>
+                        <li>RESTful API backend with Node.js and Express.js</li>
+                        <li>MongoDB for persistent and scalable data storage</li>
+                    </ul>
+                    <div class="project-stack">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>MongoDB</span>
+                        <span>REST API</span>
+                    </div>
+                </div>
+
+                <!-- Project 3: PLANTEX -->
+                <div class="project-card fade-in">
+                    <div class="project-top">
+                        <div class="project-icon-wrap">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <div class="project-title-area">
+                            <h3>PLANTEX</h3>
+                            <span class="project-label">Crop Recommendation &amp; Disease Detection</span>
+                        </div>
+                    </div>
+                    <p class="project-desc">
+                        An intelligent web system that recommends optimal crops based on soil and
+                        environmental data, and detects plant leaf diseases from uploaded images
+                        using deep learning models.
+                    </p>
+                    <ul class="project-features">
+                        <li>Crop recommendation using Random Forest classifier</li>
+                        <li>Plant disease detection using CNN model from images</li>
+                        <li>Real-time analysis and prediction output</li>
+                        <li>Built with Python, TensorFlow, and Flask</li>
+                    </ul>
+                    <div class="project-stack">
+                        <span>Python</span>
+                        <span>TensorFlow</span>
+                        <span>Flask</span>
+                        <span>CNN</span>
+                        <span>Random Forest</span>
+                    </div>
+                </div>
+
+                <!-- Project 4: EXPENZONE -->
+                <div class="project-card fade-in">
+                    <div class="project-top">
+                        <div class="project-icon-wrap">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <div class="project-title-area">
+                            <h3>EXPENZONE</h3>
+                            <span class="project-label">Expense Tracker Web Application</span>
+                        </div>
+                    </div>
+                    <p class="project-desc">
+                        A responsive web application to track and manage daily expenses with
+                        real-time monitoring capabilities and smart alerts for budget management.
+                    </p>
+                    <ul class="project-features">
+                        <li>Daily expense tracking and management dashboard</li>
+                        <li>Real-time expense monitoring with visual summaries</li>
+                        <li>Budget limit alerts when spending exceeds set limits</li>
+                        <li>Fully responsive design across all devices</li>
+                    </ul>
+                    <div class="project-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS & CERTIFICATIONS SECTION ===== -->
+    <section class="section achievements-section" id="achievements">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Recognition &amp; Learning</span>
+                <h2>Achievements &amp; Certifications</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="achievements-grid">
+
+                <div class="achievement-card fade-in">
+                    <div class="ach-icon cert">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="ach-info">
+                        <h3>Python Data Structures &amp; Algorithms</h3>
+                        <p>Udemy Certification — Comprehensive course covering fundamental and advanced DSA concepts in Python.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card fade-in">
+                    <div class="ach-icon cert">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="ach-info">
+                        <h3>Introduction to Software Engineering</h3>
+                        <p>Professional certification covering software development lifecycle, design principles, and best practices.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card fade-in">
+                    <div class="ach-icon trophy">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="ach-info">
+                        <h3>First Prize — Bugbuster Competition</h3>
+                        <p>Organized by IEEE NCERC — Won first place in a competitive debugging challenge, demonstrating strong problem-solving skills.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card fade-in">
+                    <div class="ach-icon activity">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <div class="ach-info">
+                        <h3>Interschool Rockband Competition</h3>
+                        <p>Participated in the Interschool Rockband Competition in Muscat, Oman (2018), showcasing teamwork and creative expression.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Let's Connect</span>
+                <h2>Get In Touch</h2>
+                <div class="section-divider"></div>
+                <p class="section-sub">
+                    Open to collaborations, opportunities, and conversations. Feel free to reach out!
+                </p>
+            </div>
+            <div class="contact-grid">
+
+                <a href="mailto:sanjayinmarch11@gmail.com" class="contact-card fade-in">
+                    <div class="contact-icon-wrap email">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>sanjayinmarch11@gmail.com</p>
+                </a>
+
+                <a href="tel:+918592017623" class="contact-card fade-in">
+                    <div class="contact-icon-wrap phone">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Phone</h3>
+                    <p>+91 85920 17623</p>
+                </a>
+
+                <!-- TODO: Replace # with your actual LinkedIn profile URL -->
+                <a href="#" class="contact-card fade-in" target="_blank" rel="noopener noreferrer">
+                    <div class="contact-icon-wrap linkedin">
+                        <i class="fab fa-linkedin-in"></i>
+                    </div>
+                    <h3>LinkedIn</h3>
+                    <p>Connect with me</p>
+                </a>
+
+                <!-- TODO: Replace # with your actual GitHub profile URL -->
+                <a href="#" class="contact-card fade-in" target="_blank" rel="noopener noreferrer">
+                    <div class="contact-icon-wrap github">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <h3>GitHub</h3>
+                    <p>View my repositories</p>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-name">Sanjay Muraleedharan</p>
+            <p class="footer-roles">Software Engineer &nbsp;·&nbsp; ML Enthusiast &nbsp;·&nbsp; Full Stack Developer</p>
+            <div class="footer-links">
+                <a href="mailto:sanjayinmarch11@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <!-- TODO: Replace # with your actual LinkedIn URL -->
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <!-- TODO: Replace # with your actual GitHub URL -->
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+            <p class="footer-copy">&copy; 2025 Sanjay Muraleedharan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
