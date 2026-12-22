@@ -6,7 +6,7 @@ export default function Hero() {
         <div className="hero-content">
           <p className="hero-greeting">Hello, I&apos;m</p>
           <h1 className="hero-name">Sanjay Muraleedharan</h1>
-          <h2 className="hero-role">Software Engineer | ML Enthusiast</h2>
+          <h2 className="hero-role">Software Engineer | AI Enthusiast</h2>
           <p className="hero-intro">
             Aspiring software engineer with a solid foundation in machine learning, web
             development, and AI-powered applications. Passionate about building intelligent,
