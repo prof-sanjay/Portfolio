@@ -35,7 +35,7 @@ export default function Contact() {
           </FadeIn>
 
           <FadeIn>
-            <a href="#" className="contact-card" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/sanjay-muraleedharan/" className="contact-card" target="_blank" rel="noopener noreferrer">
               <div className="contact-icon-wrap linkedin">
                 <i className="fab fa-linkedin-in" />
               </div>
@@ -45,7 +45,7 @@ export default function Contact() {
           </FadeIn>
 
           <FadeIn>
-            <a href="#" className="contact-card" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/prof-sanjay" className="contact-card" target="_blank" rel="noopener noreferrer">
               <div className="contact-icon-wrap github">
                 <i className="fab fa-github" />
               </div>

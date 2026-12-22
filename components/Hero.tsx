@@ -24,10 +24,10 @@ export default function Hero() {
             <a href="mailto:sanjayinmarch11@gmail.com" title="Email" aria-label="Email">
               <i className="fas fa-envelope" />
             </a>
-            <a href="#" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/sanjay-muraleedharan/" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
               <i className="fab fa-linkedin-in" />
             </a>
-            <a href="#" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/prof-sanjay" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
               <i className="fab fa-github" />
             </a>
           </div>

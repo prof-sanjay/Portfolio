@@ -10,10 +10,10 @@ export default function Footer() {
           <a href="mailto:sanjayinmarch11@gmail.com" aria-label="Email">
             <i className="fas fa-envelope" />
           </a>
-          <a href="#" aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/in/sanjay-muraleedharan/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
             <i className="fab fa-linkedin-in" />
           </a>
-          <a href="#" aria-label="GitHub">
+          <a href="https://github.com/prof-sanjay" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
             <i className="fab fa-github" />
           </a>
         </div>
