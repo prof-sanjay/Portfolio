@@ -41,16 +41,6 @@ export default function Achievements() {
             </div>
           </FadeIn>
 
-          <FadeIn className="achievement-card">
-            <div className="ach-icon activity">
-              <i className="fas fa-music" />
-            </div>
-            <div className="ach-info">
-              <h3>Interschool Rockband Competition</h3>
-              <p>Participated in the Interschool Rockband Competition in Muscat, Oman (2018), showcasing teamwork and creative expression.</p>
-            </div>
-          </FadeIn>
-
         </div>
       </div>
     </section>

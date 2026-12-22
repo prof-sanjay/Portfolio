@@ -41,7 +41,7 @@ export default function Skills() {
               <h3>AI &amp; Machine Learning</h3>
             </div>
             <div className="badge-group">
-              {['Machine Learning', 'TensorFlow', 'CNN', 'Random Forest', 'RAG', 'LangGraph', 'LLM Integration'].map((s) => (
+              {['Machine Learning', 'TensorFlow', 'GNN', 'Random Forest', 'RAG', 'LangGraph', 'LLM Integration'].map((s) => (
                 <span key={s} className="badge">{s}</span>
               ))}
             </div>

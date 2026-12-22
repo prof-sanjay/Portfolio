@@ -42,15 +42,15 @@ export default function About() {
               </div>
               <div className="interest-card">
                 <span className="interest-icon"><i className="fas fa-brain" /></span>
-                <span>Artificial Intelligence / ML</span>
+                <span>Agentic AI</span>
+              </div>
+              <div className="interest-card">
+                <span className="interest-icon"><i className="fas fa-network-wired" /></span>
+                <span>Deep Learning</span>
               </div>
               <div className="interest-card">
                 <span className="interest-icon"><i className="fas fa-layer-group" /></span>
                 <span>Full Stack Development</span>
-              </div>
-              <div className="interest-card">
-                <span className="interest-icon"><i className="fas fa-guitar" /></span>
-                <span>Music &amp; Guitar</span>
               </div>
             </div>
           </FadeIn>
